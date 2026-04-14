@@ -1,12 +1,7 @@
+from dataclasses import dataclass
+from pieces.pieces_types import PieceTypes, Color
+
+@dataclass
 class Piece():
-    def __init__(self, piece_type, piece_color):
-        self._type = piece_type
-        self._color = piece_color
-    
-    @property
-    def type(self):
-        return self._type
-    
-    @property
-    def color(self):
-        return self._color
+    type: PieceTypes
+    color: Color
